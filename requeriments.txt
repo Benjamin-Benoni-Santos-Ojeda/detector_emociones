@@ -1,0 +1,5 @@
+# Detector de Emociones - Dependencias
+# Solo usa tkinter que viene incluido con Python 3.x
+# No requiere instalaciones adicionales en pip
+
+tkinter  # GUI (incluido en Python 3.x - Windows, Linux, macOS)
